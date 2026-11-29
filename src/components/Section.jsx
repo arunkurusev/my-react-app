@@ -1,6 +1,7 @@
 import Counter from "./Counter";
 import Documentation from "./Documentation";
 import Hero from "./Hero";
+import ProductList from "./products/ProductList";
 import Social from "./Social";
 import Tasks from "./Tasks";
 
@@ -23,6 +24,12 @@ export default function Section() {
 
       <section id="tasks">
         <Tasks />
+      </section>
+
+      <div className="ticks"></div>
+
+      <section id="products">
+        <ProductList />
       </section>
 
       <div className="ticks"></div>
